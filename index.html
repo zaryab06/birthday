@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Four Side Border Text -->
+  <div class="border-text top"><span>🎉 Happy Birthday Happy 🎂 </span></div>
+  <div class="border-text bottom"><span>🎉 Happy Birthday Happy 🎂 </span></div>
+  <div class="border-text left"><span>🎉 Happy Birthday Happy 🎂 </span></div>
+  <div class="border-text right"><span>🎉 Happy Birthday Happy 🎂 </span></div>
+
+  <div class="container">
+    <!-- Circle of Photos -->
+    <div class="circle">
+      <img src="images/img1.jpg" class="photo" style="--i:0;">
+      <img src="images/img2.jpg" class="photo" style="--i:1;">
+      <img src="images/img3.jpg" class="photo" style="--i:2;">
+      <img src="images/img4.jpg" class="photo" style="--i:3;">
+      <img src="images/img5.jpg" class="photo" style="--i:4;">
+      <img src="images/img6.jpg" class="photo" style="--i:5;">
+      <img src="images/img7.jpg" class="photo" style="--i:6;">
+      <img src="images/img8.jpg" class="photo" style="--i:7;">
+      <img src="images/img9.jpg" class="photo" style="--i:8;">
+      <img src="images/img10.jpg" class="photo" style="--i:9;">
+      <!-- Cake in the middle -->
+      <div class="cake" id="cake">🎂</div>
+    </div>
+    <h1 class="title">Happy Birthday 🎉</h1>
+    <p class="subtitle">Wishing you lots of joy and happiness on your special day!</p>
+  </div>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti"></canvas>
+
+  <!-- Background Music -->
+  <audio id="bg-music" src="music/birthday.mp3" loop></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
